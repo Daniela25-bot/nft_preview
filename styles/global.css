@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+main {
+    width: 100%;
+    min-height: 100dvh;
+    background-color: hsl(217, 54%, 11%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    color: hsl(0, 0%, 100%)
+}
+
+p {
+    color: hsl(215, 51%, 70%)
+}
+
+.nft-price-value {
+    color: hsl(178, 100%, 50%);
+    font-weight: 600;
+}
+.nft-price-duration {
+    float: right;
+}
+
+.name {
+    color: hsl(0, 0%, 100%);
+}
+
+section {
+    padding: 24px ;
+    background-color: hsl(216, 50%, 16%);
+    border-radius: 16px;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+.equilibrium-img {
+    width: 300px;
+    border-radius: 14px;
+}
+
+.equilibrium-img:hover {
+    background-color: aquamarine;
+}
+
+
+h1 {
+    font-size: 28px;
+    margin-top: 24px;
+}
+
+h1:hover {
+    color: hsl(178, 100%, 50%);
+}
+
+p {
+    margin-top: 16px;
+    font-size: 18px;
+    width: 300px;
+    line-height: 2;
+    font-weight: 300;
+}
+
+hr {
+    margin-top: 14px;
+    border: none;
+    height: 0.1px;
+    background-color: hsl(215, 32%, 27%);
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 300px;
+    margin-top: 16px;
+}
+
+.avatar-container {
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 100%;
+    width: 45px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatar {
+    width: 40px;
+    display: block;
+}
